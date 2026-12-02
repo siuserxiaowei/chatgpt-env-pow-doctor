@@ -1,0 +1,52 @@
+{
+  "name": "chatgpt-env-pow-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Agent Skill to diagnose ChatGPT / Codex / Gemini PoW degradation, IP/ASN risk, HK/CN region blocks & latency",
+  "type": "module",
+  "license": "MIT",
+  "author": "siuserxiaowei",
+  "homepage": "https://payforgpt.com/tools/chatgpt-pow-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siuserxiaowei/chatgpt-env-pow-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/siuserxiaowei/chatgpt-env-pow-doctor/issues"
+  },
+  "bin": {
+    "chatgpt-doctor": "./bin/chatgpt-doctor.mjs",
+    "chatgpt-env-pow-doctor": "./bin/chatgpt-doctor.mjs"
+  },
+  "exports": {
+    ".": "./lib/diagnostics.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "browser/",
+    "skills/",
+    "README.md",
+    "README_ZH.md",
+    "README_ZH-TW.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/chatgpt-doctor.mjs",
+    "test": "node --test ./tests/test_doctor.mjs"
+  },
+  "keywords": [
+    "chatgpt",
+    "openai",
+    "codex",
+    "gemini",
+    "pow",
+    "sentinel",
+    "diagnostics",
+    "cli",
+    "agent-skill",
+    "network"
+  ]
+}
