@@ -136,9 +136,9 @@ cp -R skills/chatgpt-env-pow-doctor ~/.agents/skills/chatgpt-env-pow-doctor
 
 | 免费在线工具 / 资源 | 适用场景 | 直达链接 |
 | :--- | :--- | :--- |
-| **ChatGPT PoW 降智在线检测器** | 可视化解析 `proofofwork.difficulty` 风险等级与修复方案 | [payforgpt.com/tools/chatgpt-pow-checker](https://payforgpt.com/tools/chatgpt-pow-checker) |
-| **AI 账号 6 维环境在线体检** | 浏览器一键排查地区、IP 风险、Cloudflare 出口与会话健康度 | [payforgpt.com/tools/ai-account-env-checker](https://payforgpt.com/tools/ai-account-env-checker) |
-| **港澳 ChatGPT 港币比价与拒付排查** | 香港/澳门信用卡拒付排障与多渠道价格对比 | [payforgpt.com/tools/hk-macau-chatgpt-price-checker](https://payforgpt.com/tools/hk-macau-chatgpt-price-checker) |
+| **ChatGPT PoW 降智在线检测器** | 可视化解析 `proofofwork.difficulty` 风险等级与修复方案 | [payforgpt.com/tools/jiangzhi-check](https://payforgpt.com/tools/jiangzhi-check) |
+| **AI 账号 6 维环境在线体检** | 浏览器一键排查地区、IP 风险、Cloudflare 出口与会话健康度 | [payforgpt.com/tools/env-check](https://payforgpt.com/tools/env-check) |
+| **港澳 ChatGPT 港币比价与拒付排查** | 香港/澳门信用卡拒付排障与多渠道价格对比 | [payforgpt.com/zh-hant/price](https://payforgpt.com/zh-hant/price) |
 | **跨境税费与 6% 专票成本对比器** | 对比 0 加价数电普票与 6% 专票进项抵扣后的真实税后成本 | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
 | **企业与高校团队采购 / 合规开票** | 支持支付宝与对公转账 + 大陆增值税发票（含已核实 B2B 档位：`ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`） | [payforgpt.com/qiye-caigou](https://payforgpt.com/qiye-caigou) · [繁體專區](https://payforgpt.com/zh-hant) |
 

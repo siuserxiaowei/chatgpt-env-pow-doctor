@@ -137,9 +137,9 @@ Prefer a browser UI with zero CLI setup, or managing team procurement & China ma
 
 | Free Companion Tool / Resource | What It Checks / Solves | Link |
 | :--- | :--- | :--- |
-| **Online ChatGPT PoW Checker** | Visual Sentinel `proofofwork.difficulty` analyzer & degradation fix guide | [payforgpt.com/tools/chatgpt-pow-checker](https://payforgpt.com/tools/chatgpt-pow-checker) |
-| **6-Dimension AI Account Env Checker** | Browser-side check for region, IP risk, Cloudflare trace & session hygiene | [payforgpt.com/tools/ai-account-env-checker](https://payforgpt.com/tools/ai-account-env-checker) |
-| **HK / Macau ChatGPT Price Checker** | Transparent HKD/MOP comparison & card-decline troubleshooting | [payforgpt.com/tools/hk-macau-chatgpt-price-checker](https://payforgpt.com/tools/hk-macau-chatgpt-price-checker) |
+| **Online ChatGPT PoW Checker** | Visual Sentinel `proofofwork.difficulty` analyzer & degradation fix guide | [payforgpt.com/tools/jiangzhi-check](https://payforgpt.com/tools/jiangzhi-check) |
+| **6-Dimension AI Account Env Checker** | Browser-side check for region, IP risk, Cloudflare trace & session hygiene | [payforgpt.com/tools/env-check](https://payforgpt.com/tools/env-check) |
+| **HK / Macau ChatGPT Price Checker** | Transparent HKD/MOP comparison & card-decline troubleshooting | [payforgpt.com/zh-hant/price](https://payforgpt.com/zh-hant/price) |
 | **Cross-Border Tax & VAT Comparator** | Compare 0-markup general invoice vs 6% VAT special invoice after-tax cost | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
 | **Enterprise Procurement & VAT Invoice** | Corporate / university procurement with Alipay / corporate bank transfer + China mainland VAT invoice (e.g., verified B2B policy: `ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`) | [payforgpt.com/qiye-caigou](https://payforgpt.com/qiye-caigou) · [繁體專區](https://payforgpt.com/zh-hant) |
 

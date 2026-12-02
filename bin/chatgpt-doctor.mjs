@@ -280,7 +280,7 @@ function renderDashboard(report, c) {
     console.log(`      ${idx + 1}. ${fix}`);
   });
   console.log("");
-  console.log(c.dim("  Online PoW & 6-Dimension Web Checkers: https://payforgpt.com/tools/chatgpt-pow-checker"));
+  console.log(c.dim("  Online PoW & 6-Dimension Web Checkers: https://payforgpt.com/tools/jiangzhi-check"));
   console.log("");
 }
 

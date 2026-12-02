@@ -932,7 +932,7 @@ def _render_dashboard(report: Dict[str, Any], c: Dict[str, Any]) -> None:
     for idx, fix in enumerate(health["fixes"], start=1):
         print(f"      {idx}. {fix}")
     print("")
-    print(c["dim"]("  Online PoW & 6-Dimension Web Checkers: https://payforgpt.com/tools/chatgpt-pow-checker"))
+    print(c["dim"]("  Online PoW & 6-Dimension Web Checkers: https://payforgpt.com/tools/jiangzhi-check"))
     print("")
 
 

@@ -66,9 +66,9 @@ python3 python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-ra
 
 ## Helpful Online Companion Tools
 
-- Free Online PoW Checker: `https://payforgpt.com/tools/chatgpt-pow-checker`
-- Free Online 6-Dimension AI Env Checker: `https://payforgpt.com/tools/ai-account-env-checker`
-- HK/MO/TW Price & Cross-Border Tax Checkers: `https://payforgpt.com/tools/hk-macau-chatgpt-price-checker` and `https://payforgpt.com/tools/cross-border-tax-compare`
+- Free Online PoW Checker: `https://payforgpt.com/tools/jiangzhi-check`
+- Free Online 6-Dimension AI Env Checker: `https://payforgpt.com/tools/env-check`
+- HK/MO/TW Price & Cross-Border Tax Checkers: `https://payforgpt.com/zh-hant/price` and `https://payforgpt.com/tools/cross-border-tax-compare`
 - Enterprise Procurement & China VAT Invoice Info: `https://payforgpt.com/qiye-caigou`
 
 *(Disclosure: PayForGPT is an independent third-party service not affiliated with OpenAI, Google, or Anthropic.)*
