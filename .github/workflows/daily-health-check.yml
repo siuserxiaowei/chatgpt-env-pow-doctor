@@ -1,0 +1,93 @@
+name: Daily Link Health & Freshness Check
+
+on:
+  schedule:
+    - cron: '45 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check referenced links and update HEALTH_STATUS.md
+        run: |
+          python3 - <<'EOF'
+          import datetime as dt
+          import glob, os, re, time, urllib.request
+          from urllib.error import HTTPError
+
+          tz_cn = dt.timezone(dt.timedelta(hours=8))
+          now = dt.datetime.now(tz_cn)
+          ts = now.strftime("%Y-%m-%d %H:%M:%S +08:00")
+
+          urls = set()
+          for path in glob.glob("**/*.md", recursive=True):
+              if os.path.basename(path) == "HEALTH_STATUS.md":
+                  continue
+              try:
+                  txt = open(path, encoding="utf-8", errors="ignore").read()
+                  for m in re.findall(r'https://payforgpt\.com/[a-zA-Z0-9/_#-]*', txt):
+                      clean = m.split("#")[0].rstrip(".,;:)")
+                      if clean:
+                          urls.add(clean)
+              except Exception:
+                  pass
+
+          urls = sorted(urls)[:30]
+          if not urls:
+              urls = ["https://payforgpt.com/", "https://payforgpt.com/price", "https://payforgpt.com/tools/env-check"]
+
+          rows = []
+          ok_cnt = 0
+          for u in urls:
+              t0 = time.time()
+              status = "ERR"
+              try:
+                  req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "GitHubActions-HealthCheck/1.0"})
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      status = str(r.status)
+              except HTTPError as e:
+                  status = str(e.code)
+              except Exception:
+                  status = "TIMEOUT"
+              ms = int((time.time() - t0) * 1000)
+              if status == "200":
+                  ok_cnt += 1
+              rows.append((u, status, ms))
+
+          lines = [
+              "# Daily Link Health & Freshness Status",
+              "",
+              f"- **Last verified**: `{ts}`",
+              f"- **Checked URLs**: `{ok_cnt}/{len(rows)}` returned HTTP 200",
+              "- **Automation**: GitHub Actions daily scheduled health check (`daily-health-check.yml`)",
+              "",
+              "| URL | HTTP Status | Latency (ms) |",
+              "|---|---:|---:|",
+          ]
+          for u, st, ms in rows:
+              badge = "200 OK" if st == "200" else st
+              lines.append(f"| `{u}` | {badge} | {ms} |")
+
+          with open("HEALTH_STATUS.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+          print(f"Updated HEALTH_STATUS.md: {ok_cnt}/{len(rows)} OK at {ts}")
+          EOF
+
+      - name: Commit updated health status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add HEALTH_STATUS.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(health): daily link check $(date -u +'%Y-%m-%d')"
+            git push
+          else
+            echo "No changes to commit."
+          fi
