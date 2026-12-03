@@ -137,9 +137,11 @@ Prefer a browser UI with zero CLI setup, or managing team procurement & China ma
 
 | Free Companion Tool / Resource | What It Checks / Solves | Link |
 | :--- | :--- | :--- |
-| **Online ChatGPT PoW Checker** | Visual Sentinel `proofofwork.difficulty` analyzer & degradation fix guide | [payforgpt.com/tools/jiangzhi-check](https://payforgpt.com/tools/jiangzhi-check) |
-| **6-Dimension AI Account Env Checker** | Browser-side check for region, IP risk, Cloudflare trace & session hygiene | [payforgpt.com/tools/env-check](https://payforgpt.com/tools/env-check) |
-| **HK / Macau ChatGPT Price Checker** | Transparent HKD/MOP comparison & card-decline troubleshooting | [payforgpt.com/zh-hant/price](https://payforgpt.com/zh-hant/price) |
+| **Online ChatGPT PoW Checker (EN / 简 / 繁)** | Visual Sentinel `proofofwork.difficulty` analyzer, 5 capability probes & PNG result card export | [payforgpt.com/tools/jiangzhi-check?lang=en](https://payforgpt.com/tools/jiangzhi-check?lang=en) |
+| **6-Dimension AI Account Env Checker (EN / 简 / 繁)** | Browser-side check for exit region/ASN, timezone/locale match, ChatGPT/Codex/Claude/Gemini availability & PNG card export | [payforgpt.com/tools/env-check?lang=en](https://payforgpt.com/tools/env-check?lang=en) |
+| **ChatGPT / Claude / Gemini Plan & API Break-Even** | 30-second multi-AI plan selector and subscription vs pay-as-you-go API break-even calculator | [payforgpt.com/tools/ai-plan-selector](https://payforgpt.com/tools/ai-plan-selector) |
+| **Universal AI Markdown Cleaner** | Strip DeepSeek `<think>` tags & citation noise, protect `$a*b*c$` LaTeX math, export clean Markdown / Word | [payforgpt.com/tools/chatgpt-markdown](https://payforgpt.com/tools/chatgpt-markdown) |
+| **HK / Macau & Global Payment Guide** | Transparent HKD/MOP comparison & unsupported-country card-decline troubleshooting | [payforgpt.com/en](https://payforgpt.com/en) · [繁體價格頁](https://payforgpt.com/zh-hant/price) |
 | **Cross-Border Tax & VAT Comparator** | Compare 0-markup general invoice vs 6% VAT special invoice after-tax cost | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
 | **Enterprise Procurement & VAT Invoice** | Corporate / university procurement with Alipay / corporate bank transfer + China mainland VAT invoice (e.g., verified B2B policy: `ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`) | [payforgpt.com/qiye-caigou](https://payforgpt.com/qiye-caigou) · [繁體專區](https://payforgpt.com/zh-hant) |
 

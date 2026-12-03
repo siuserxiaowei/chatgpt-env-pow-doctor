@@ -111,6 +111,6 @@
   console.log("       - 000002 .. 000007  => High PoW Degradation Risk (降智风险高)");
   console.log("       - 000000 .. 000001  => Severe Risk");
   console.log("  5. Run locally:  npx chatgpt-env-pow-doctor --pow <hex>");
-  console.log("     Or check online: https://payforgpt.com/tools/jiangzhi-check");
+  console.log("     Or check online: https://payforgpt.com/tools/jiangzhi-check?lang=en");
   console.groupEnd();
 })();

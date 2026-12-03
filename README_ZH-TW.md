@@ -125,8 +125,10 @@ cp -R skills/chatgpt-env-pow-doctor ~/.agents/skills/chatgpt-env-pow-doctor
 
 | 免費線上工具 / 資源 | 適用場景 | 連結 |
 | :--- | :--- | :--- |
-| **ChatGPT PoW 降智線上檢測器** | 視覺化解析 `proofofwork.difficulty` 風險等級與修復步驟 | [payforgpt.com/tools/jiangzhi-check](https://payforgpt.com/tools/jiangzhi-check) |
-| **AI 帳號 6 維環境線上體檢** | 瀏覽器一鍵檢查出口地區、IP 風險與 Cloudflare 節點 | [payforgpt.com/tools/env-check](https://payforgpt.com/tools/env-check) |
+| **ChatGPT PoW 降智線上檢測器（繁/簡/EN）** | 視覺化解析 `proofofwork.difficulty` 風險等級、5 道探針題與一鍵匯出 PNG 卡片 | [payforgpt.com/tools/jiangzhi-check?lang=zh-hant](https://payforgpt.com/tools/jiangzhi-check?lang=zh-hant) |
+| **AI 帳號 6 維環境線上體檢（繁/簡/EN）** | 瀏覽器一鍵檢查出口地區/ASN、時區語言與 ChatGPT/Claude/Gemini 支援狀態 | [payforgpt.com/tools/env-check?lang=zh-hant](https://payforgpt.com/tools/env-check?lang=zh-hant) |
+| **ChatGPT / Claude / Gemini 選型與 API 回本計算器** | 30 秒跨平台套餐推薦 + 訂閱 vs API 按量回本試算 | [payforgpt.com/tools/ai-plan-selector](https://payforgpt.com/tools/ai-plan-selector) |
+| **AI 回答通用格式清洗（ChatGPT/DeepSeek/Word）** | 去除 DeepSeek `<think>` 與引用標記，保護 `$a*b*c$` 公式直貼 Word | [payforgpt.com/tools/chatgpt-markdown](https://payforgpt.com/tools/chatgpt-markdown) |
 | **香港 / 澳門 ChatGPT 港幣比價與拒付排查** | 港澳信用卡拒付排錯、港幣/澳門元比價參考 | [payforgpt.com/zh-hant/price](https://payforgpt.com/zh-hant/price) |
 | **跨境稅費與 6% 專票成本比較器** | 比較普票與中國內地 6% 增值稅專票抵扣後的實際成本 | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
 | **繁體專區 & 企業團隊採購開票** | 支援支付寶、對公轉帳與中國內地增值稅發票（已核實 B2B 方案：`ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`） | [payforgpt.com/zh-hant](https://payforgpt.com/zh-hant) · [企業採購專區](https://payforgpt.com/qiye-caigou) |
