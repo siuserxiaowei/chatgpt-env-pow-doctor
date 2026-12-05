@@ -143,9 +143,21 @@ Prefer a browser UI with zero CLI setup, or managing team procurement & China ma
 | **Universal AI Markdown Cleaner** | Strip DeepSeek `<think>` tags & citation noise, protect `$a*b*c$` LaTeX math, export clean Markdown / Word | [payforgpt.com/tools/chatgpt-markdown](https://payforgpt.com/tools/chatgpt-markdown) |
 | **HK / Macau & Global Payment Guide** | Transparent HKD/MOP comparison & unsupported-country card-decline troubleshooting | [payforgpt.com/en](https://payforgpt.com/en) · [繁體價格頁](https://payforgpt.com/zh-hant/price) |
 | **Cross-Border Tax & VAT Comparator** | Compare 0-markup general invoice vs 6% VAT special invoice after-tax cost | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
+| **Codex / Antigravity / Claude Quota Reset Tracker** | Live rolling/weekly quota reset countdown & PST-to-local timezone converter | [payforgpt.com/tools/quota-reset-tracker](https://payforgpt.com/tools/quota-reset-tracker) |
+| **AI KYC & Account Ban Risk Self-Check** | Diagnose Claude / ChatGPT / Gemini regional, card, and login risk signals locally | [payforgpt.com/tools/kyc-ban-risk-check](https://payforgpt.com/tools/kyc-ban-risk-check) |
+| **Local ChatGPT Session JSON Inspector** | Browser-only validator for temporary Session JSON structure and expiry (zero upload) | [payforgpt.com/tools/session-inspector](https://payforgpt.com/tools/session-inspector) |
+| **International Card Decline Troubleshooter** | Pinpoint card-decline causes and compare multi-currency subscription costs | [payforgpt.com/tools/payment-decline-check](https://payforgpt.com/tools/payment-decline-check) |
+| **Codex & Dual-Model ROI Calculator** | Estimate break-even across ChatGPT Plus / 5x / 20x and dual-model dev workflows | [payforgpt.com/tools/codex-pro-roi-calculator](https://payforgpt.com/tools/codex-pro-roi-calculator) |
 | **Enterprise Procurement & VAT Invoice** | Corporate / university procurement with Alipay / corporate bank transfer + China mainland VAT invoice (e.g., verified B2B policy: `ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`) | [payforgpt.com/qiye-caigou](https://payforgpt.com/qiye-caigou) · [繁體專區](https://payforgpt.com/zh-hant) |
 
 > **Transparency Disclosure**: PayForGPT is an independent third-party service and is **not** affiliated with OpenAI, Google, or Anthropic. Payment options include Alipay and corporate bank transfer with China mainland VAT invoices (0-markup general invoice / 6% VAT special invoice for eligible teams). Refund terms are explicitly scoped (`充值失败全额退款`; Gemini Turkey tier: `质保订阅，非违规掉订阅按剩余天数按比例退款，封号不换`).
+
+### 2026-12 Latest Diagnostics, Quota & Model Guides
+
+- **Codex CLI 0.174 Cloud & `/status` Quota Guide**: [payforgpt.com/blog/codex-cli-0-174-cloud-chat-status-quota-guide-2026](https://payforgpt.com/blog/codex-cli-0-174-cloud-chat-status-quota-guide-2026)
+- **Antigravity Dec 2026 Terms, Argon Removal & Low-Quota Alerts**: [payforgpt.com/blog/antigravity-december-2026-terms-argon-removed-quota-guide](https://payforgpt.com/blog/antigravity-december-2026-terms-argon-removed-quota-guide) · [Login `not eligible` / Verify Loop Fix](https://payforgpt.com/blog/antigravity-login-not-eligible-verify-loop-fix-2026)
+- **AI KYC, Virtual Card & Account Migration Checklist**: [payforgpt.com/blog/ai-kyc-ban-virtual-card-migration-2026](https://payforgpt.com/blog/ai-kyc-ban-virtual-card-migration-2026)
+- **Dec 2026 Model Comparisons**: [GPT-6.2 Astra/Sol vs Claude Fable 5.2/Opus 5.5](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026) · [GPT-6.2 Astra/Sol vs Gemini 4 Neon/Carbon](https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026) · [HK GPT-6.2, Gemini 4 Neon & Codex Guide (EN)](https://payforgpt.com/en/hong-kong-gpt-6-2-gemini-4-neon-codex-guide)
 
 ---
 
@@ -226,6 +238,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 - [chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide) — China enterprise & university AI procurement compliance and VAT invoice checklist
 - [chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit) — Open-source templates for OA memos, accounting journal entries, 3-vendor quotes & 6% VAT special invoice workflows
 - [payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) — Companion local-only bilingual Chrome extension for one-click exit region & PoW difficulty checks
+- [ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook) — 2026 AI subscription tier reference, Codex CLI config template, China 6% VAT invoice checklist & HK/MO/TW payment troubleshooting
 
 ## License
 
