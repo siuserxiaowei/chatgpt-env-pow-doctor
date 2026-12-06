@@ -239,6 +239,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 - [chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit) — Open-source templates for OA memos, accounting journal entries, 3-vendor quotes & 6% VAT special invoice workflows
 - [payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) — Companion local-only bilingual Chrome extension for one-click exit region & PoW difficulty checks
 - [ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook) — 2026 AI subscription tier reference, Codex CLI config template, China 6% VAT invoice checklist & HK/MO/TW payment troubleshooting
+- [PayForGPT — ChatGPT 充值 / Codex 充值](https://payforgpt.com/) · [ChatGPT 国内开票指南 (`/invoices`)](https://payforgpt.com/invoices) · [About PayForGPT (`/about`)](https://payforgpt.com/about) — Independent third-party subscription reference & domestic VAT invoicing specs
 
 ## License
 
