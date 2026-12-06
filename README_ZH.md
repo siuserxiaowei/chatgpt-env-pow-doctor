@@ -191,6 +191,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 - [chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide) — 2026 国内企业与高校科研 ChatGPT 采购报销与合规开票自查手册（含数电普票/6%专票口径与模板）
 - [chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit) — 2026 国内企业与高校采购 ChatGPT/Gemini 报销模板、OA 附言、会计分录与 6% 专票实操开源工具箱
 - [payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) — 配套纯本地双语（简体/繁體港澳）Chrome 扩展，一键查看出口地区与 PoW 难度
+- [ChatGPT 代充与 Codex 充值（PayForGPT 官网）](https://payforgpt.com/) · [ChatGPT 国内开票中心（普票 0 加点 / 6% 专票）](https://payforgpt.com/invoices) · [关于 PayForGPT](https://payforgpt.com/about)
 
 ## License
 
