@@ -163,7 +163,7 @@ Prefer a browser UI with zero CLI setup, or managing team procurement & China ma
 
 ### 2026-12 Invoicing Update & Related Pages
 
-> **2026-12 invoicing update**: VAT special invoices issued by the PayForGPT domestic compliant entity now use the **3% small-scale / micro-enterprise VAT special invoice** rate (1–4 seats: 0% markup e-fapiao same day; 5+ seats or corporate/university buyers: 3% special invoice, bank transfer and stamped contract). The old "6% special invoice" wording is retired. For invoicing and B2B procurement, contact WeChat `TokenBuddy`.
+> **2026-12 invoicing update**: VAT special invoices issued by the PayForGPT domestic compliant entity now use the **3% small-scale / micro-enterprise VAT special invoice** rate (1–4 seats: 0% markup e-fapiao same day; 5+ seats or corporate/university buyers: 3% special invoice, bank transfer and stamped contract). The old "6% special invoice" wording is retired. For invoicing and B2B procurement, contact dedicated WeChat `siuserxiaowei` before payment (retail order support stays on WeChat `TokenBuddy`).
 
 - Service boundaries, temporary-Session handling and after-sales rules: [PayForGPT Trust & Safety](https://payforgpt.com/trust)
 - Codex quota and choosing Plus / Pro 5x / Pro 20x: [Codex plans on PayForGPT](https://payforgpt.com/codex)
