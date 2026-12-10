@@ -32,7 +32,7 @@ jobs:
       - name: Smoke-test CLI offline & VAT calculator
         run: |
           node ./bin/chatgpt-doctor.mjs --offline --pow 000002 --json
-          node ./bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06 --json
+          node ./bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03 --json
 
   test-python:
     name: Python Tests (${{ matrix.python-version }})
@@ -56,4 +56,4 @@ jobs:
       - name: Smoke-test Python CLI offline & VAT calculator
         run: |
           python3 ./python/chatgpt_doctor.py --offline --pow 000002 --json
-          python3 ./python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06 --json
+          python3 ./python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03 --json

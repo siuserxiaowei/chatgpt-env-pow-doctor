@@ -65,15 +65,15 @@ class TestChatgptDoctor(unittest.TestCase):
         self.assertEqual(mismatch["status"], "mismatch")
 
     def test_calculate_vat_net_cost(self):
-        res = doc.calculate_vat_net_cost(seats=5, unit_price=1520, tax_rate=0.06)
+        res = doc.calculate_vat_net_cost(seats=5, unit_price=1520, tax_rate=0.03)
         self.assertEqual(res["grossTotal"], 7600.0)
-        self.assertEqual(res["netExTaxTotal"], 7169.81)
-        self.assertEqual(res["deductibleVatTotal"], 430.19)
-        self.assertEqual(res["effectiveUnitNetCost"], 1433.96)
-        self.assertEqual(res["vatPerSeat"], 86.04)
+        self.assertEqual(res["netExTaxTotal"], 7378.64)
+        self.assertEqual(res["deductibleVatTotal"], 221.36)
+        self.assertEqual(res["effectiveUnitNetCost"], 1475.73)
+        self.assertEqual(res["vatPerSeat"], 44.27)
 
-        cmp = doc.calculate_vat_net_cost(seats=5, unit_price=1520, tax_rate=0.06, normal_unit_price=1480)
-        self.assertEqual(cmp["normalComparison"]["netSavingsWithSpecialVat"], 230.19)
+        cmp = doc.calculate_vat_net_cost(seats=5, unit_price=1520, tax_rate=0.03, normal_unit_price=1480)
+        self.assertEqual(cmp["normalComparison"]["netSavingsWithSpecialVat"], 21.36)
 
     def test_compute_health_score(self):
         clean = doc.compute_health_score(
@@ -110,14 +110,14 @@ class TestChatgptDoctor(unittest.TestCase):
         self.assertEqual(parsed["health"]["score"], 75)
 
         vat_proc = subprocess.run(
-            [sys.executable, CLI_PATH, "--vat-calc", "--seats", "5", "--unit-price", "1520", "--tax-rate", "0.06", "--json"],
+            [sys.executable, CLI_PATH, "--vat-calc", "--seats", "5", "--unit-price", "1520", "--tax-rate", "0.03", "--json"],
             check=True,
             capture_output=True,
             text=True,
         )
         parsed_vat = json.loads(vat_proc.stdout)
         self.assertEqual(parsed_vat["vat"]["grossTotal"], 7600.0)
-        self.assertEqual(parsed_vat["vat"]["netExTaxTotal"], 7169.81)
+        self.assertEqual(parsed_vat["vat"]["netExTaxTotal"], 7378.64)
 
 
 if __name__ == "__main__":

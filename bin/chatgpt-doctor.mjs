@@ -23,7 +23,7 @@ function parseArgs(argv) {
     vatCalc: false,
     seats: 5,
     unitPrice: 1520,
-    taxRate: 0.06,
+    taxRate: 0.03,
     normalUnitPrice: null,
   };
 
@@ -107,7 +107,7 @@ OPTIONS:
   --vat-calc                Run China Enterprise VAT Net-Cost Estimator (no network needed)
     --seats <n>             Number of seats for --vat-calc (default: 5)
     --unit-price <rmb>      Tax-inclusive unit price in RMB (default: 1520)
-    --tax-rate <rate>       VAT special invoice rate as decimal (default: 0.06)
+    --tax-rate <rate>       VAT special invoice rate as decimal (default: 0.03, small-scale/micro-enterprise VAT special invoice)
     --normal-unit-price <n> Optional normal-invoice unit price for side-by-side comparison
   -v, --version             Print version
   -h, --help                Show this help
@@ -117,7 +117,7 @@ EXAMPLES:
   chatgpt-doctor --pow 000002
   chatgpt-doctor --offline --pow 000032 --json
   chatgpt-doctor --timeout 3000 --json
-  chatgpt-doctor --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06
+  chatgpt-doctor --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03
 `);
 }
 
