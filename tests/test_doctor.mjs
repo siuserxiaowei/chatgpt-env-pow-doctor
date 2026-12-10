@@ -120,17 +120,17 @@ test("checkIpExitConsistency detects consistent exits and split-tunnel mismatche
   assert.equal(v6Split.status, "mismatch");
 });
 
-test("calculateVatNetCost computes 6% VAT input-tax deduction accurately", () => {
-  const res = calculateVatNetCost({ seats: 5, unitPrice: 1520, taxRate: 0.06 });
+test("calculateVatNetCost computes 3% VAT input-tax deduction accurately", () => {
+  const res = calculateVatNetCost({ seats: 5, unitPrice: 1520, taxRate: 0.03 });
   assert.equal(res.grossTotal, 7600);
-  assert.equal(res.netExTaxTotal, 7169.81);
-  assert.equal(res.deductibleVatTotal, 430.19);
-  assert.equal(res.effectiveUnitNetCost, 1433.96);
-  assert.equal(res.vatPerSeat, 86.04);
+  assert.equal(res.netExTaxTotal, 7378.64);
+  assert.equal(res.deductibleVatTotal, 221.36);
+  assert.equal(res.effectiveUnitNetCost, 1475.73);
+  assert.equal(res.vatPerSeat, 44.27);
 
-  const cmp = calculateVatNetCost({ seats: 5, unitPrice: 1520, taxRate: 0.06, normalUnitPrice: 1480 });
+  const cmp = calculateVatNetCost({ seats: 5, unitPrice: 1520, taxRate: 0.03, normalUnitPrice: 1480 });
   assert.equal(cmp.normalComparison.normalGrossTotal, 7400);
-  assert.equal(cmp.normalComparison.netSavingsWithSpecialVat, 230.19);
+  assert.equal(cmp.normalComparison.netSavingsWithSpecialVat, 21.36);
 });
 
 test("computeHealthScore penalizes unsupported region + datacenter ASN + severe PoW", () => {
@@ -176,10 +176,10 @@ test("runDiagnostics offline mode and CLI --json flags work end-to-end", async (
 
   const vatOut = execFileSync(
     process.execPath,
-    [CLI_PATH, "--vat-calc", "--seats", "5", "--unit-price", "1520", "--tax-rate", "0.06", "--json"],
+    [CLI_PATH, "--vat-calc", "--seats", "5", "--unit-price", "1520", "--tax-rate", "0.03", "--json"],
     { encoding: "utf8" }
   );
   const parsedVat = JSON.parse(vatOut);
   assert.equal(parsedVat.vat.grossTotal, 7600);
-  assert.equal(parsedVat.vat.netExTaxTotal, 7169.81);
+  assert.equal(parsedVat.vat.netExTaxTotal, 7378.64);
 });

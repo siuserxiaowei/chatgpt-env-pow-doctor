@@ -372,7 +372,7 @@ def check_ip_exit_consistency(
 def calculate_vat_net_cost(
     seats: float = 5,
     unit_price: float = 1520,
-    tax_rate: float = 0.06,
+    tax_rate: float = 0.03,
     normal_unit_price: Optional[float] = None,
 ) -> Dict[str, Any]:
     if seats <= 0:
@@ -380,7 +380,7 @@ def calculate_vat_net_cost(
     if unit_price <= 0:
         raise ValueError("unit_price must be a positive number")
     if tax_rate < 0 or tax_rate >= 1:
-        raise ValueError("tax_rate must be between 0 and 1 (e.g., 0.06 for 6%)")
+        raise ValueError("tax_rate must be between 0 and 1 (e.g., 0.03 for 3%)")
 
     gross_total = round(seats * unit_price, 2)
     net_ex_tax_total = round(gross_total / (1.0 + tax_rate), 2)
@@ -420,7 +420,7 @@ def calculate_vat_net_cost(
         "effectiveUnitNetCost": effective_unit_net_cost,
         "vatPerSeat": vat_per_seat,
         "normalComparison": normal_comparison,
-        "referenceNote": "Verified B2B reference tier: ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票 (for eligible corporate / team procurement).",
+        "referenceNote": "Verified B2B reference tier: ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 专票 (for eligible corporate / team procurement).",
         "disclaimer": "Actual input-VAT credit eligibility depends on your organization's taxpayer status (一般纳税人 vs 小规模纳税人/高校科研单位) and internal finance rules.",
     }
 
@@ -949,7 +949,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--vat-calc", action="store_true", help="Run China Enterprise VAT Net-Cost Estimator")
     parser.add_argument("--seats", type=float, default=5, help="Seats count for --vat-calc (default: 5)")
     parser.add_argument("--unit-price", type=float, default=1520, help="Tax-inclusive unit price in RMB (default: 1520)")
-    parser.add_argument("--tax-rate", type=float, default=0.06, help="VAT special invoice rate (default: 0.06)")
+    parser.add_argument("--tax-rate", type=float, default=0.03, help="VAT special invoice rate (default: 0.03, small-scale/micro-enterprise VAT special invoice)")
     parser.add_argument("--normal-unit-price", type=float, default=None, help="Optional normal-invoice unit price for comparison")
     parser.add_argument("-v", "--version", action="version", version=VERSION)
 

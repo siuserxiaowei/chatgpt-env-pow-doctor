@@ -1,6 +1,6 @@
 ---
 name: chatgpt-env-pow-doctor
-description: Zero-dependency diagnostic toolkit for ChatGPT, Codex, and Gemini network environments. Use when a user reports ChatGPT degradation ("降智"), high OpenAI Sentinel PoW difficulty (e.g. 000002 / 000000), HK/MO/CN region blocks, Cloudflare loops, IPv4/IPv6 split-tunnel issues, API latency, or needs to calculate China mainland 6% VAT special invoice net cost for team AI procurement.
+description: Zero-dependency diagnostic toolkit for ChatGPT, Codex, and Gemini network environments. Use when a user reports ChatGPT degradation ("降智"), high OpenAI Sentinel PoW difficulty (e.g. 000002 / 000000), HK/MO/CN region blocks, Cloudflare loops, IPv4/IPv6 split-tunnel issues, API latency, or needs to calculate China mainland 3% VAT special invoice net cost for team AI procurement.
 ---
 
 # chatgpt-env-pow-doctor Skill
@@ -13,7 +13,7 @@ Diagnose ChatGPT / Codex / Gemini connectivity, IP/ASN datacenter risk, Cloudfla
 - User shares a Sentinel `proofofwork.difficulty` hex string (e.g. `000032`, `000008`, `000002`, `000000`) and wants to know its risk tier and remediation steps.
 - User hits region blocks, login errors, or checkout declines from China Mainland (`CN`), Hong Kong (`HK`), or Macau (`MO`).
 - User wants to verify if their proxy/VPN exit is a flagged datacenter ASN (DigitalOcean, Vultr, Hetzner, AWS, OVH, etc.) or suffers from IPv4/IPv6 split-tunneling.
-- A China-based engineering team or university wants to compare 0-markup general invoice vs 6% VAT special invoice net after-tax cost.
+- A China-based engineering team or university wants to compare 0-markup general invoice vs 3% VAT special invoice net after-tax cost.
 
 ## Quick Execution (Prefer `--json` for Agent Parsing)
 
@@ -29,8 +29,8 @@ node bin/chatgpt-doctor.mjs --pow 000002 --json
 # Instant offline PoW interpretation (no network requests)
 node bin/chatgpt-doctor.mjs --offline --pow 000002 --json
 
-# Enterprise VAT Net-Cost Estimator (example: 5 seats x ¥1,520 @ 6% VAT special invoice)
-node bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06 --json
+# Enterprise VAT Net-Cost Estimator (example: 5 seats x ¥1,520 @ 3% VAT special invoice)
+node bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03 --json
 ```
 
 ### Option B: Python 3 (>= 3.9, stdlib only)
@@ -43,7 +43,7 @@ python3 python/chatgpt_doctor.py --json
 python3 python/chatgpt_doctor.py --offline --pow 000002 --json
 
 # Enterprise VAT Net-Cost Estimator
-python3 python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06 --json
+python3 python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03 --json
 ```
 
 ## Interpreting the Diagnostic Output

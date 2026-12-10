@@ -87,8 +87,8 @@ node ./bin/chatgpt-doctor.mjs --pow 000002
 # 離線秒查 PoW 並輸出 JSON（適合腳本 / CI / AI Agent）
 node ./bin/chatgpt-doctor.mjs --offline --pow 000002 --json
 
-# 大灣區 / 內地關聯企業 6% 增值稅專票淨成本試算
-node ./bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06
+# 大灣區 / 內地關聯企業 3% 增值稅專票淨成本試算
+node ./bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03
 ```
 
 ### 2. Python 3 CLI（>= 3.9，僅內建標準庫）
@@ -97,7 +97,7 @@ node ./bin/chatgpt-doctor.mjs --vat-calc --seats 5 --unit-price 1520 --tax-rate 
 python3 ./python/chatgpt_doctor.py
 python3 ./python/chatgpt_doctor.py --pow 000008 --timeout 4000
 python3 ./python/chatgpt_doctor.py --json
-python3 ./python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.06
+python3 ./python/chatgpt_doctor.py --vat-calc --seats 5 --unit-price 1520 --tax-rate 0.03
 ```
 
 ### 3. 瀏覽器 Console 唯讀檢測（免裝外掛）
@@ -130,8 +130,8 @@ cp -R skills/chatgpt-env-pow-doctor ~/.agents/skills/chatgpt-env-pow-doctor
 | **ChatGPT / Claude / Gemini 選型與 API 回本計算器** | 30 秒跨平台套餐推薦 + 訂閱 vs API 按量回本試算 | [payforgpt.com/tools/ai-plan-selector](https://payforgpt.com/tools/ai-plan-selector) |
 | **AI 回答通用格式清洗（ChatGPT/DeepSeek/Word）** | 去除 DeepSeek `<think>` 與引用標記，保護 `$a*b*c$` 公式直貼 Word | [payforgpt.com/tools/chatgpt-markdown](https://payforgpt.com/tools/chatgpt-markdown) |
 | **香港 / 澳門 ChatGPT 港幣比價與拒付排查** | 港澳信用卡拒付排錯、港幣/澳門元比價參考 | [payforgpt.com/zh-hant/price](https://payforgpt.com/zh-hant/price) |
-| **跨境稅費與 6% 專票成本比較器** | 比較普票與中國內地 6% 增值稅專票抵扣後的實際成本 | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
-| **繁體專區 & 企業團隊採購開票** | 支援支付寶、對公轉帳與中國內地增值稅發票（已核實 B2B 方案：`ChatGPT 20x 满 5 套起 ¥1,520/套含 6% 专票`） | [payforgpt.com/zh-hant](https://payforgpt.com/zh-hant) · [企業採購專區](https://payforgpt.com/qiye-caigou) |
+| **跨境稅費與 3% 專票成本比較器** | 比較普票與中國內地 3% 增值稅專票抵扣後的實際成本 | [payforgpt.com/tools/cross-border-tax-compare](https://payforgpt.com/tools/cross-border-tax-compare) |
+| **繁體專區 & 企業團隊採購開票** | 支援支付寶、對公轉帳與中國內地增值稅發票（已核實 B2B 方案：`ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 专票`） | [payforgpt.com/zh-hant](https://payforgpt.com/zh-hant) · [企業採購專區](https://payforgpt.com/qiye-caigou) |
 
 > **透明免責聲明**：PayForGPT 為獨立第三方服務商，與 OpenAI、Google、Anthropic 無任何隸屬或官方合作關係。退款條款具明確範圍：`充值失败全额退款`；Gemini 土耳其區方案為 `质保订阅，非违规掉订阅按剩余天数按比例退款，封号不换`。
 
@@ -175,7 +175,7 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 
 - [hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026) — 2026 香港及澳門 ChatGPT Plus / Pro (5x/20x) 信用卡拒付排查、港幣比價、免費環境自檢與大灣區企業開票對接指南
 - [chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide) — 2026 企業與高校科研 ChatGPT 採購報銷與合規開票自查手冊
-- [chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit) — 企業與高校採購 ChatGPT/Gemini 報銷模板、OA 附言、會計分錄與 6% 專票實操工具箱
+- [chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit) — 企業與高校採購 ChatGPT/Gemini 報銷模板、OA 附言、會計分錄與 3% 專票實操工具箱
 - [payforgpt-env-pow-checker](https://github.com/siuserxiaowei/payforgpt-env-pow-checker) — 配套純本機雙語（简体/繁體港澳）Chrome 擴充功能
 
 ## License
