@@ -227,6 +227,16 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 
 ---
 
+## 📡 Separating Network PoW Degradation from Developer Phone / KYC Verification
+
+When `chatgpt-env-pow-doctor` reports a clean IP/ASN and healthy Sentinel PoW (`>= 000032`), yet OpenAI Codex or Anthropic Claude Code still blocks onboarding or triggers re-verification, the bottleneck is usually **phone number type (VoIP / disposable SMS vs. real carrier SIM) or Persona KYC mismatch** rather than exit-node quality:
+
+- [OpenAI / Codex Developer Phone Verification & Physical SIM Guide](https://getgiffgaff.com/guides/codex-phone-verification/) — Explains why shared SMS pools trigger Codex verification loops and how to verify with a long-term controllable physical SIM.
+- [Claude & Claude Code KYC / Phone Verification Troubleshooting Guide](https://getgiffgaff.com/en/guides/claude-code-kyc-phone-verification/) — Step-by-step checklist for separating IP/region mismatches from phone and identity verification blocks on Claude Code.
+- [UK +44 E.164 Number Formatter — Free Local Browser Tool](https://getgiffgaff.com/tools/uk-number-formatter/) — Zero-login, browser-local formatter that converts `07xxx` UK mobile numbers into strict `+44 7xxx` E.164 format required by developer SMS forms.
+
+---
+
 ## Star History
 
 <a href="https://www.star-history.com/#siuserxiaowei/chatgpt-env-pow-doctor&Date">
